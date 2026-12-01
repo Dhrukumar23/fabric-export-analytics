@@ -1,21 +1,21 @@
-# Daily sales digest · data up to 2026-11-29
+# Daily sales digest · data up to 2026-11-30
 
-**Last business day (2026-11-27):** €146k net revenue (+13% vs the average of the last 8 same weekdays).
-**Year to date:** €26.51M against a pro-rata target of €27.98M (**94.7%**). Currency effect vs planning rates: €22k.
+**Last business day (2026-11-30):** €150k net revenue (+5% vs the average of the last 8 same weekdays).
+**Year to date:** €26.66M against a pro-rata target of €28.11M (**94.8%**). Currency effect vs planning rates: €24k.
 
 ## Target achievement by country (YTD, pro-rata)
 
 | Country | YTD revenue | Achievement | Month pace | FX effect |
 |---|---:|---:|---:|---:|
-| Poland ⚠️ | €2.43M | 86% | 71% | €-34k |
-| United Kingdom ⚠️ | €2.21M | 88% | 88% | €37k |
-| Switzerland | €2.08M | 91% | 100% | €16k |
-| Italy | €2.25M | 93% | 121% | €0k |
-| Sweden | €1.89M | 93% | 117% | €1k |
-| Germany | €7.09M | 93% | 97% | €0k |
-| France | €3.11M | 98% | 98% | €0k |
-| United States | €3.62M | 104% | 88% | €37k |
-| Japan | €1.82M | 111% | 140% | €-35k |
+| Poland ⚠️ | €2.44M | 86% | 72% | €-35k |
+| United Kingdom ⚠️ | €2.22M | 88% | 90% | €38k |
+| Switzerland | €2.08M | 90% | 96% | €16k |
+| Sweden | €1.89M | 93% | 113% | €1k |
+| Germany | €7.13M | 93% | 98% | €0k |
+| Italy | €2.28M | 94% | 127% | €0k |
+| France | €3.14M | 98% | 103% | €0k |
+| United States | €3.64M | 104% | 89% | €38k |
+| Japan | €1.82M | 111% | 137% | €-35k |
 
 ## Unusual activity
 
@@ -23,5 +23,5 @@
 
 ## Data quality (this run)
 
-- 77 contract checks · 0 rows quarantined · 0 values auto-fixed
+- 67 contract checks · 0 rows quarantined · 4 values auto-fixed
 - FX source: ECB Data Portal (live)
