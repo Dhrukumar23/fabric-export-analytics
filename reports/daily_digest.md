@@ -1,7 +1,7 @@
-# Daily sales digest · data up to 2026-12-04
+# Daily sales digest · data up to 2026-12-05
 
 **Last business day (2026-12-04):** €75k net revenue (-42% vs the average of the last 8 same weekdays).
-**Year to date:** €27.06M against a pro-rata target of €28.52M (**94.9%**). Currency effect vs planning rates: €28k.
+**Year to date:** €27.10M against a pro-rata target of €28.52M (**95.0%**). Currency effect vs planning rates: €29k.
 
 ## Target achievement by country (YTD, pro-rata)
 
@@ -11,11 +11,11 @@
 | United Kingdom ⚠️ | €2.25M | 88% | 90% | €39k |
 | Switzerland | €2.10M | 90% | 74% | €16k |
 | Sweden | €1.92M | 93% | 103% | €0k |
-| Germany | €7.23M | 93% | 89% | €0k |
+| Germany | €7.23M | 93% | 91% | €0k |
 | Italy | €2.36M | 96% | 234% | €0k |
-| France | €3.17M | 98% | 64% | €0k |
-| United States | €3.71M | 104% | 109% | €42k |
-| Japan | €1.84M | 111% | 75% | €-35k |
+| France | €3.18M | 98% | 91% | €0k |
+| United States | €3.72M | 105% | 131% | €43k |
+| Japan | €1.85M | 111% | 100% | €-34k |
 
 ## Unusual activity
 
