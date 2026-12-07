@@ -1,6 +1,6 @@
 {
   "last_business_date": "2026-12-04",
-  "last_data_date": "2026-12-05",
+  "last_data_date": "2026-12-06",
   "last_day_revenue": 74940.9,
   "same_weekday_avg": 129866.65625000001,
   "month_share_elapsed": 0.17391304347826086,
@@ -11,38 +11,38 @@
       "mtd": 34973.79,
       "target_eur": 235400.0,
       "ytd": 2478939.0700000003,
-      "ytd_plan_fx": 2515199.480000001,
+      "ytd_plan_fx": 2515199.4800000004,
       "ytd_target_closed": 2841300.0,
       "ytd_target": 2882239.1304347827,
       "mtd_pace": 0.8542875637213254,
       "ytd_ach": 0.8600740458429814,
-      "fx_impact": -36260.410000000615
+      "fx_impact": -36260.41000000015
     },
     {
       "country_code": "GB",
       "country": "United Kingdom",
-      "mtd": 31510.67,
+      "mtd": 27043.260000000002,
       "target_eur": 201900.0,
-      "ytd": 2252762.600000001,
-      "ytd_plan_fx": 2213369.8200000003,
+      "ytd": 2248295.1900000004,
+      "ytd_plan_fx": 2208781.2399999998,
       "ytd_target_closed": 2522900.0,
       "ytd_target": 2558013.0434782607,
-      "mtd_pace": 0.8974064016840019,
-      "ytd_ach": 0.880668926119628,
-      "fx_impact": 39392.78000000073
+      "mtd_pace": 0.770177043090639,
+      "ytd_ach": 0.8789224885823408,
+      "fx_impact": 39513.95000000065
     },
     {
       "country_code": "CH",
       "country": "Switzerland",
       "mtd": 23533.33,
       "target_eur": 182800.0,
-      "ytd": 2103408.2899999996,
+      "ytd": 2103408.29,
       "ytd_plan_fx": 2086950.2800000007,
       "ytd_target_closed": 2300400.0,
       "ytd_target": 2332191.304347826,
       "mtd_pace": 0.7402442423413568,
-      "ytd_ach": 0.9019021235859537,
-      "fx_impact": 16458.009999998845
+      "ytd_ach": 0.9019021235859539,
+      "fx_impact": 16458.00999999931
     },
     {
       "country_code": "SE",
@@ -50,12 +50,12 @@
       "mtd": 28787.55,
       "target_eur": 161300.0,
       "ytd": 1918106.86,
-      "ytd_plan_fx": 1917636.55,
+      "ytd_plan_fx": 1917636.5499999998,
       "ytd_target_closed": 2038200.0,
       "ytd_target": 2066252.1739130435,
       "mtd_pace": 1.0262145846249227,
       "ytd_ach": 0.9283024038481772,
-      "fx_impact": 470.3100000000559
+      "fx_impact": 470.3100000002887
     },
     {
       "country_code": "DE",
@@ -101,13 +101,13 @@
       "country": "United States",
       "mtd": 74698.68,
       "target_eur": 329000.0,
-      "ytd": 3717412.5599999996,
+      "ytd": 3717412.56,
       "ytd_plan_fx": 3674215.79,
       "ytd_target_closed": 3497100.0,
       "ytd_target": 3554317.3913043477,
       "mtd_pace": 1.3055240425531913,
       "ytd_ach": 1.0458864954195326,
-      "fx_impact": 43196.76999999955
+      "fx_impact": 43196.77000000002
     },
     {
       "country_code": "JP",
@@ -115,33 +115,33 @@
       "mtd": 27853.309999999998,
       "target_eur": 160800.0,
       "ytd": 1851780.7400000002,
-      "ytd_plan_fx": 1886212.3799999997,
+      "ytd_plan_fx": 1886212.38,
       "ytd_target_closed": 1639600.0,
       "ytd_target": 1667565.2173913044,
       "mtd_pace": 0.995998336442786,
       "ytd_ach": 1.1104697559576577,
-      "fx_impact": -34431.63999999943
+      "fx_impact": -34431.639999999665
     }
   ],
   "anomalies": [],
   "margin_drift": [
     {
       "segment": "Key Account",
-      "gm": 0.3699780647105313,
-      "gm_prev": 0.36875514828702805,
-      "pp": 0.12229164235032508
+      "gm": 0.37015202104541306,
+      "gm_prev": 0.3686938054958553,
+      "pp": 0.1458215549557773
     },
     {
       "segment": "Industrial OEM",
-      "gm": 0.4262313807674026,
-      "gm_prev": 0.41916742156999715,
-      "pp": 0.7063959197405434
+      "gm": 0.4275074937046786,
+      "gm_prev": 0.4191718956319104,
+      "pp": 0.8335598072768236
     },
     {
       "segment": "SME Workshop",
       "gm": 0.4628331487589064,
-      "gm_prev": 0.45330188266953725,
-      "pp": 0.9531266089369161
+      "gm_prev": 0.4529517160898445,
+      "pp": 0.9881432669061885
     },
     {
       "segment": "Distributor",
@@ -151,15 +151,15 @@
     }
   ],
   "dq": {
-    "run_id": "d8a50bec8f3d",
+    "run_id": "a59faabf8f08",
     "checks": 71,
     "errors": 0,
     "auto_fixed": 0,
-    "fx_source": "ECB Data Portal (live)"
+    "fx_source": "Synthetic fallback (ECB offline)"
   },
   "ytd": {
-    "revenue": 27095016.129999995,
+    "revenue": 27090548.72,
     "target": 28517752.173913043,
-    "fx_impact": 28825.819999999134
+    "fx_impact": 28946.990000000456
   }
 }
