@@ -1,165 +1,165 @@
 {
-  "last_business_date": "2026-12-04",
-  "last_data_date": "2026-12-06",
-  "last_day_revenue": 74940.9,
-  "same_weekday_avg": 129866.65625000001,
-  "month_share_elapsed": 0.17391304347826086,
+  "last_business_date": "2026-12-07",
+  "last_data_date": "2026-12-07",
+  "last_day_revenue": 107412.15,
+  "same_weekday_avg": 139662.68125,
+  "month_share_elapsed": 0.21739130434782608,
   "countries": [
     {
       "country_code": "PL",
       "country": "Poland",
-      "mtd": 34973.79,
+      "mtd": 42624.590000000004,
       "target_eur": 235400.0,
-      "ytd": 2478939.0700000003,
-      "ytd_plan_fx": 2515199.4800000004,
+      "ytd": 2486589.87,
+      "ytd_plan_fx": 2523198.580000001,
       "ytd_target_closed": 2841300.0,
-      "ytd_target": 2882239.1304347827,
-      "mtd_pace": 0.8542875637213254,
-      "ytd_ach": 0.8600740458429814,
-      "fx_impact": -36260.41000000015
+      "ytd_target": 2892473.913043478,
+      "mtd_pace": 0.8329359133389976,
+      "ytd_ach": 0.85967581549719,
+      "fx_impact": -36608.710000000894
     },
     {
       "country_code": "GB",
       "country": "United Kingdom",
-      "mtd": 27043.260000000002,
+      "mtd": 47580.04,
       "target_eur": 201900.0,
-      "ytd": 2248295.1900000004,
-      "ytd_plan_fx": 2208781.2399999998,
+      "ytd": 2268831.970000001,
+      "ytd_plan_fx": 2228412.37,
       "ytd_target_closed": 2522900.0,
-      "ytd_target": 2558013.0434782607,
-      "mtd_pace": 0.770177043090639,
-      "ytd_ach": 0.8789224885823408,
-      "fx_impact": 39513.95000000065
+      "ytd_target": 2566791.304347826,
+      "mtd_pace": 1.0840425160970777,
+      "ytd_ach": 0.8839175846345128,
+      "fx_impact": 40419.600000001024
     },
     {
       "country_code": "CH",
       "country": "Switzerland",
-      "mtd": 23533.33,
+      "mtd": 33445.78,
       "target_eur": 182800.0,
-      "ytd": 2103408.29,
-      "ytd_plan_fx": 2086950.2800000007,
+      "ytd": 2113320.7399999998,
+      "ytd_plan_fx": 2096815.8500000006,
       "ytd_target_closed": 2300400.0,
-      "ytd_target": 2332191.304347826,
-      "mtd_pace": 0.7402442423413568,
-      "ytd_ach": 0.9019021235859539,
-      "fx_impact": 16458.00999999931
+      "ytd_target": 2340139.1304347827,
+      "mtd_pace": 0.8416334135667396,
+      "ytd_ach": 0.9030748268404701,
+      "fx_impact": 16504.8899999992
     },
     {
       "country_code": "SE",
       "country": "Sweden",
-      "mtd": 28787.55,
+      "mtd": 28852.67,
       "target_eur": 161300.0,
-      "ytd": 1918106.86,
-      "ytd_plan_fx": 1917636.5499999998,
+      "ytd": 1918171.9799999995,
+      "ytd_plan_fx": 1917703.2199999997,
       "ytd_target_closed": 2038200.0,
-      "ytd_target": 2066252.1739130435,
-      "mtd_pace": 1.0262145846249227,
-      "ytd_ach": 0.9283024038481772,
-      "fx_impact": 470.3100000002887
+      "ytd_target": 2073265.2173913044,
+      "mtd_pace": 0.8228287786732796,
+      "ytd_ach": 0.9251937301169545,
+      "fx_impact": 468.7599999997765
     },
     {
       "country_code": "DE",
       "country": "Germany",
-      "mtd": 96869.78,
+      "mtd": 107355.09,
       "target_eur": 610100.0,
-      "ytd": 7229339.469999999,
-      "ytd_plan_fx": 7229339.469999999,
+      "ytd": 7239824.779999998,
+      "ytd_plan_fx": 7239824.779999998,
       "ytd_target_closed": 7631400.0,
-      "ytd_target": 7737504.347826087,
-      "mtd_pace": 0.9129671119488608,
-      "ytd_ach": 0.9343244468781642,
+      "ytd_target": 7764030.434782608,
+      "mtd_pace": 0.8094302802819209,
+      "ytd_ach": 0.932482792386518,
       "fx_impact": 0.0
     },
     {
       "country_code": "IT",
       "country": "Italy",
-      "mtd": 78210.88,
+      "mtd": 89181.04,
       "target_eur": 192300.0,
-      "ytd": 2359483.58,
-      "ytd_plan_fx": 2359483.58,
+      "ytd": 2370453.74,
+      "ytd_plan_fx": 2370453.74,
       "ytd_target_closed": 2434900.0,
-      "ytd_target": 2468343.4782608696,
-      "mtd_pace": 2.3385988559542383,
-      "ytd_ach": 0.955897589124197,
+      "ytd_target": 2476704.347826087,
+      "mtd_pace": 2.1332958086323455,
+      "ytd_ach": 0.9571000035109771,
       "fx_impact": 0.0
     },
     {
       "country_code": "FR",
       "country": "France",
-      "mtd": 40183.64,
+      "mtd": 52099.09,
       "target_eur": 254300.0,
-      "ytd": 3183782.96,
-      "ytd_plan_fx": 3183782.96,
+      "ytd": 3195698.4099999997,
+      "ytd_plan_fx": 3195698.4099999997,
       "ytd_target_closed": 3207100.0,
-      "ytd_target": 3251326.086956522,
-      "mtd_pace": 0.9085958710184822,
-      "ytd_ach": 0.9792259757557117,
+      "ytd_target": 3262382.6086956523,
+      "mtd_pace": 0.9424137396775462,
+      "ytd_ach": 0.9795596633828568,
       "fx_impact": 0.0
     },
     {
       "country_code": "US",
       "country": "United States",
-      "mtd": 74698.68,
+      "mtd": 104741.02,
       "target_eur": 329000.0,
-      "ytd": 3717412.56,
-      "ytd_plan_fx": 3674215.79,
+      "ytd": 3747454.900000001,
+      "ytd_plan_fx": 3702272.330000001,
       "ytd_target_closed": 3497100.0,
-      "ytd_target": 3554317.3913043477,
-      "mtd_pace": 1.3055240425531913,
-      "ytd_ach": 1.0458864954195326,
-      "fx_impact": 43196.77000000002
+      "ytd_target": 3568621.7391304346,
+      "mtd_pace": 1.4644641094224924,
+      "ytd_ach": 1.050112669243881,
+      "fx_impact": 45182.56999999983
     },
     {
       "country_code": "JP",
       "country": "Japan",
-      "mtd": 27853.309999999998,
+      "mtd": 33687.05,
       "target_eur": 160800.0,
-      "ytd": 1851780.7400000002,
-      "ytd_plan_fx": 1886212.38,
+      "ytd": 1857614.4800000004,
+      "ytd_plan_fx": 1891886.2,
       "ytd_target_closed": 1639600.0,
-      "ytd_target": 1667565.2173913044,
-      "mtd_pace": 0.995998336442786,
-      "ytd_ach": 1.1104697559576577,
-      "fx_impact": -34431.639999999665
+      "ytd_target": 1674556.5217391304,
+      "mtd_pace": 0.9636842661691544,
+      "ytd_ach": 1.109317276475537,
+      "fx_impact": -34271.71999999951
     }
   ],
   "anomalies": [],
   "margin_drift": [
     {
       "segment": "Key Account",
-      "gm": 0.37015202104541306,
-      "gm_prev": 0.3686938054958553,
-      "pp": 0.1458215549557773
-    },
-    {
-      "segment": "Industrial OEM",
-      "gm": 0.4275074937046786,
-      "gm_prev": 0.4191718956319104,
-      "pp": 0.8335598072768236
+      "gm": 0.37272986830396504,
+      "gm_prev": 0.36814348814989367,
+      "pp": 0.4586380154071368
     },
     {
       "segment": "SME Workshop",
-      "gm": 0.4628331487589064,
-      "gm_prev": 0.4529517160898445,
-      "pp": 0.9881432669061885
+      "gm": 0.46037093432437687,
+      "gm_prev": 0.4518641009625867,
+      "pp": 0.8506833361790145
+    },
+    {
+      "segment": "Industrial OEM",
+      "gm": 0.4301284708573846,
+      "gm_prev": 0.41857199493123937,
+      "pp": 1.1556475926145227
     },
     {
       "segment": "Distributor",
-      "gm": 0.35108041572236737,
-      "gm_prev": 0.3327664065451711,
-      "pp": 1.8314009177196278
+      "gm": 0.35263979838805604,
+      "gm_prev": 0.3325353469247975,
+      "pp": 2.010445146325851
     }
   ],
   "dq": {
-    "run_id": "a59faabf8f08",
+    "run_id": "4e1328b6a2a3",
     "checks": 71,
-    "errors": 0,
+    "errors": 1,
     "auto_fixed": 0,
-    "fx_source": "Synthetic fallback (ECB offline)"
+    "fx_source": "ECB Data Portal (live)"
   },
   "ytd": {
-    "revenue": 27090548.72,
-    "target": 28517752.173913043,
-    "fx_impact": 28946.990000000456
+    "revenue": 27197960.870000005,
+    "target": 28618965.217391297,
+    "fx_impact": 31695.389999999432
   }
 }
