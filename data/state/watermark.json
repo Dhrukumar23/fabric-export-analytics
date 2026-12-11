@@ -1,5 +1,5 @@
 {
-  "last_business_date": "2026-12-09",
+  "last_business_date": "2026-12-10",
   "runs": [
     {
       "run_id": "a4fd65f230f6",
@@ -462,6 +462,14 @@
       "started": "2026-12-10T20:53:36+00:00",
       "days": 1,
       "rows_loaded": 36,
+      "rows_quarantined": 0,
+      "fx_source": "ECB Data Portal (live)"
+    },
+    {
+      "run_id": "eddc36e53a31",
+      "started": "2026-12-11T21:58:05+00:00",
+      "days": 1,
+      "rows_loaded": 47,
       "rows_quarantined": 0,
       "fx_source": "ECB Data Portal (live)"
     }
