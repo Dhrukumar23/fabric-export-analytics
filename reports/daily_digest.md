@@ -1,7 +1,7 @@
-# Daily sales digest · data up to 2026-12-12
+# Daily sales digest · data up to 2026-12-13
 
 **Last business day (2026-12-11):** €82k net revenue (-34% vs the average of the last 8 same weekdays).
-**Year to date:** €27.47M against a pro-rata target of €29.02M (**94.6%**). Currency effect vs planning rates: €34k.
+**Year to date:** €27.46M against a pro-rata target of €29.02M (**94.6%**). Currency effect vs planning rates: €34k.
 
 ## Target achievement by country (YTD, pro-rata)
 
@@ -12,7 +12,7 @@
 | Switzerland ⚠️ | €2.13M | 90% | 68% | €17k |
 | Sweden | €1.93M | 92% | 70% | €0k |
 | Germany | €7.30M | 93% | 72% | €0k |
-| Italy | €2.42M | 96% | 184% | €0k |
+| Italy | €2.42M | 96% | 183% | €0k |
 | France | €3.23M | 98% | 84% | €0k |
 | United States | €3.79M | 104% | 111% | €48k |
 | Japan | €1.87M | 110% | 73% | €-34k |
@@ -23,5 +23,5 @@
 
 ## Data quality (this run)
 
-- 71 contract checks · 0 rows quarantined · 0 values auto-fixed
+- 83 contract checks · 0 rows quarantined · 0 values auto-fixed
 - FX source: ECB Data Portal (live)
