@@ -23,5 +23,5 @@
 
 ## Data quality (this run)
 
-- 101 contract checks · 1 rows quarantined · 2 values auto-fixed
+- 42 contract checks · 0 rows quarantined · 0 values auto-fixed
 - FX source: ECB Data Portal (live)
