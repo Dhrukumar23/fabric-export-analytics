@@ -23,5 +23,5 @@
 
 ## Data quality (this run)
 
-- 83 contract checks · 0 rows quarantined · 0 values auto-fixed
-- FX source: ECB Data Portal (live)
+- 54 contract checks · 0 rows quarantined · 0 values auto-fixed
+- FX source: Synthetic fallback (ECB offline)
