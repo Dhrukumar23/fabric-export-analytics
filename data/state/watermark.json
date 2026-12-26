@@ -1,14 +1,6 @@
 {
-  "last_business_date": "2026-12-24",
+  "last_business_date": "2026-12-25",
   "runs": [
-    {
-      "run_id": "284f31ffbffd",
-      "started": "2026-10-26T11:07:54+00:00",
-      "days": 1,
-      "rows_loaded": 2,
-      "rows_quarantined": 0,
-      "fx_source": "ECB Data Portal (live)"
-    },
     {
       "run_id": "32723e7f2de1",
       "started": "2026-10-27T10:35:13+00:00",
@@ -480,6 +472,14 @@
       "rows_loaded": 101,
       "rows_quarantined": 2,
       "fx_source": "Synthetic fallback (ECB offline)"
+    },
+    {
+      "run_id": "36168bd27276",
+      "started": "2026-12-26T11:41:19+00:00",
+      "days": 1,
+      "rows_loaded": 68,
+      "rows_quarantined": 1,
+      "fx_source": "ECB Data Portal (live)"
     }
   ]
 }
